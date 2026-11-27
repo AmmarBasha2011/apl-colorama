@@ -1,0 +1,21 @@
+{
+  "name": "colorama",
+  "package": "colorama",
+  "version": "1.0.0",
+  "title": "مكتبة colorama — ألوان الطرفية للغة APL",
+  "description": "ألوان وخلفيات وأنماط للطرفية، وبتشتغل على ويندوز كمان.",
+  "entry": "colorama_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "colorama"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "colorama",
+    "colorama"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-colorama"
+}
